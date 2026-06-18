@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  margin: 0;
+  padding: 40px;
+}
+
+@font-face {
+  font-family: "bismilah";
+  src: url("../FONT/Bismillah\ Script.ttf");
+}
+.wrap {
+  margin: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* HEADER */
+.header {
+  background-color: #e7f0fb;
+  text-align: center;
+  padding: 30px 10px;
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.header h1 {
+  font-family: Playfair Display;
+  color: #1e4fa2;
+  margin-bottom: 5px;
+}
+
+.header p {
+  font-style: italic;
+  color: #555;
+  font-family: Quicksand;
+}
+
+/* KONTEN UTAMA */
+.judul-web {
+  font-family: mulish;
+  color: #176b3b;
+}
+
+.content {
+  background: #fff;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.isi-web {
+  font-family: Poppins;
+}
+
+.tambahan-isi-web {
+  font-family: Poppins;
+}
+
+.merah {
+  color: red;
+}
+
+em {
+  font-weight: bold;
+}
+
+/* QUOTE */
+blockquote {
+  font-style: Lora;
+  background: #e7f0fb;
+  padding: 15px 20px;
+  margin: 20px;
+  border-left: 5px solid #1e4fa2;
+  border-radius: 8px;
+}
+
+/* CATATAN */
+.note {
+  font-family: inter;
+  background: linear-gradient(to right, #fff0f0, #ffe6e6);
+  color: #830404;
+  margin: 20px;
+  border-left: 5px solid #b22222;
+  padding: 1px 20px;
+  border-radius: 10px;
+}
+
+.penutup {
+  display: flex;
+  flex-direction: column; /* 🔥 ini kuncinya! */
+  align-items: flex-end;  /* biar dua-duanya di sisi kanan */
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.penulis {
+  text-align: left;
+  font-weight: bold;
+  color: #333;
+  font-size: 18px;
+  font-family: caveat;
+}
+
+/* Signature */
+.signature {
+  font-family: "bismilah";
+  font-size: 35px;
+  color: #b91c1c;
+  text-align: right;
+
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 10px 0;
+  color: #555;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+}
+
+/* Container: Posisikan ke kiri atas sesuai permintaan sebelumnya */
+.nav-back-container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 20px 0; /* Jarak atas dan bawah */
+  margin-left: 5%; /* Memberikan jarak dari tepi kiri layar sebesar 5% */ 
+  margin-bottom: 10px;
+}
+
+/* Gaya tombol Back: Dibuat seperti kotak navigasi yang elegan */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  
+  /* Warna & Font */
+  color: #334155; 
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  
+  /* Bentuk Kotak */
+  padding: 10px 18px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0; /* Garis tipis halus */
+  border-radius: 10px; /* Sudut membulat modern */
+  
+  /* Shadow halus agar terlihat timbul */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Ukuran ikon SVG */
+.btn-back .icon {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.3s ease;
+}
+
+/* Efek Hover (Saat kursor di atas tombol) */
+.btn-back:hover {
+  background-color: #f8fafc;
+  color: #2563eb; /* Biru HSI */
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+  transform: translateX(-3px); /* Sedikit bergeser ke kiri saat hover */
+}
+
+/* Animasi Ikon saat Hover */
+.btn-back:hover .icon {
+  transform: scale(1.1);
+}

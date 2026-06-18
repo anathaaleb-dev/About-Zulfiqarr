@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slicing Samase | Official Store</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Konfigurasi Tailwind (Opsional, untuk font dan warna kustom) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'samase-gold': '#c9a961',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Gaya khusus untuk animasi hamburger menu */
+        .hamburger-line {
+            transition: all 0.3s ease-in-out;
+        }
+        .hamburger.active .hamburger-line:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .hamburger-line:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .hamburger-line:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+    </style>
+</head>
+<body class="font-inter bg-gray-50">
+    <div class="max-w-4xl mx-auto flex justify-between items-center p-4">
+        <a href="../../projects/project-3.html" 
+        class="flex items-center gap-2 px-4 py-2 border border-slate-300 rounded-lg text-slate-600 font-medium transition-all duration-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 active:scale-95">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+            </svg>
+            
+            <span>Back to Project</span>
+        </a>
+    </div>
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex-shrink-0">
+                    <img src="logo-samase.png" alt="Samase Logo" class="h-10">
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-samase-gold font-medium transition-colors duration-300">Koleksi</a>
+                    <a href="#" class="text-gray-700 hover:text-samase-gold font-medium transition-colors duration-300">Seragam</a>
+                    <a href="#" class="text-gray-700 hover:text-samase-gold font-medium transition-colors duration-300">Tentang</a>
+                    <a href="#" class="text-gray-700 hover:text-samase-gold font-medium transition-colors duration-300">Blog</a>
+                    <a href="#" class="text-gray-700 hover:text-samase-gold font-medium transition-colors duration-300">Store</a>
+                </div>
+
+                <!-- Desktop Icons -->
+                <div class="hidden md:flex items-center space-x-4 text-gray-700">
+                    <a href="#" class="hover:text-samase-gold transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                    </a>
+                    <a href="#" class="hover:text-samase-gold transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+                    </a>
+                    <a href="#" class="hover:text-samase-gold transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <div class="md:hidden hamburger cursor-pointer">
+                    <span class="hamburger-line block w-6 h-0.5 bg-gray-700"></span>
+                    <span class="hamburger-line block w-6 h-0.5 bg-gray-700 mt-1.5"></span>
+                    <span class="hamburger-line block w-6 h-0.5 bg-gray-700 mt-1.5"></span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu hidden md:hidden pb-4">
+                <a href="#" class="block py-2 text-gray-700 hover:text-samase-gold font-medium">Koleksi</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-samase-gold font-medium">Seragam</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-samase-gold font-medium">Tentang</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-samase-gold font-medium">Blog</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-samase-gold font-medium">Store</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative w-full h-screen">
+            <img src="images/hero-bg.jpg" alt="Hero Banner" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                <div class="text-center text-white px-4">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4">Quality in Every Stitch</h1>
+                    <p class="text-lg md:text-xl mb-8">Koleksi terbaru dengan desain modern dan bahan premium.</p>
+                    <a href="#" class="bg-samase-gold hover:bg-yellow-700 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-300">Belanja Sekarang</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kategori Section -->
+        <section class="py-16">
+            <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Belanja Berdasarkan Kategori</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <a href="#" class="group block bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105">
+                        <img src="images/kategori-kemeja.jpg" alt="Kemeja" class="w-full h-48 sm:h-56 object-cover">
+                        <h3 class="p-4 text-center font-semibold text-gray-700 group-hover:text-samase-gold transition-colors">Kemeja</h3>
+                    </a>
+                    <a href="#" class="group block bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105">
+                        <img src="images/kategori-jaket.jpg" alt="Jaket" class="w-full h-48 sm:h-56 object-cover">
+                        <h3 class="p-4 text-center font-semibold text-gray-700 group-hover:text-samase-gold transition-colors">Jaket</h3>
+                    </a>
+                    <a href="#" class="group block bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105">
+                        <img src="images/kategori-celana.jpg" alt="Celana" class="w-full h-48 sm:h-56 object-cover">
+                        <h3 class="p-4 text-center font-semibold text-gray-700 group-hover:text-samase-gold transition-colors">Celana</h3>
+                    </a>
+                    <a href="#" class="group block bg-white rounded-lg shadow-lg overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105">
+                        <img src="images/kategori-aksesoris.jpg" alt="Aksesoris" class="w-full h-48 sm:h-56 object-cover">
+                        <h3 class="p-4 text-center font-semibold text-gray-700 group-hover:text-samase-gold transition-colors">Aksesoris</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produk Unggulan Section -->
+        <section class="py-16 bg-white">
+            <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Produk Unggulan</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                    <div class="text-center">
+                        <img src="images/produk-1.jpg" alt="Produk 1" class="w-full h-auto rounded-lg mb-3">
+                        <h4 class="text-sm font-medium text-gray-800 mb-1">Nama Produk 1</h4>
+                        <p class="text-base font-bold text-samase-gold">Rp 350.000</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="images/produk-2.jpg" alt="Produk 2" class="w-full h-auto rounded-lg mb-3">
+                        <h4 class="text-sm font-medium text-gray-800 mb-1">Nama Produk 2</h4>
+                        <p class="text-base font-bold text-samase-gold">Rp 450.000</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="images/produk-3.jpg" alt="Produk 3" class="w-full h-auto rounded-lg mb-3">
+                        <h4 class="text-sm font-medium text-gray-800 mb-1">Nama Produk 3</h4>
+                        <p class="text-base font-bold text-samase-gold">Rp 550.000</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="images/produk-4.jpg" alt="Produk 4" class="w-full h-auto rounded-lg mb-3">
+                        <h4 class="text-sm font-medium text-gray-800 mb-1">Nama Produk 4</h4>
+                        <p class="text-base font-bold text-samase-gold">Rp 299.000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300">
+        <div class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Bantuan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Pengiriman</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Pengembalian</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Panduan Ukuran</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Tentang Samase</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Karir</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Kontak</a></li>
+                        <li><a href="#" class="hover:text-samase-gold transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Ikuti Kami</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-samase-gold transition-colors">Fb</a>
+                        <a href="#" class="hover:text-samase-gold transition-colors">Ig</a>
+                        <a href="#" class="hover:text-samase-gold transition-colors">Tw</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2024 Samase. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - Zulfiqar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { primary: '#2563EB', dark: '#0F172A' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans">
+
+    <nav class="bg-white border-b border-gray-200 py-4 px-6 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-2 text-slate-600 hover:text-primary transition-colors font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+                </svg>
+                Back to Home
+            </a>
+            <span class="font-bold text-slate-900">Project Video</span>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-6 py-12">
+        <header class="mb-10 text-center">
+            <span class="text-primary font-semibold tracking-wider text-sm uppercase">Qur’an Recitation</span>
+            <h1 class="text-4xl font-bold text-slate-900 mt-2 mb-4">Tasmi’ul Qur’an & Tahajji</h1>
+            <p class="text-slate-500 text-lg"> Dokumentasi storan hafalan Al-Qur’an Juz 30 & Juz 29 serta tahajji Surah Al-Fatihah dalam bentuk video.</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+            <div class="rounded-xl overflow-hidden shadow-lg border-2 border-white aspect-video bg-black">
+                <iframe
+                    class="w-full h-full"
+                    src="https://drive.google.com/file/d/1eqdJQMhzoY8tCsy_AtlgQfvJdd1kOxNE/preview"
+                    allow="autoplay">
+                </iframe>   
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-lg border-2 border-white aspect-video bg-black">
+                <!-- belum di masuk kan ke youtube -->
+                 <img src="" alt="Sedang Di Edit">
+            </div>
+        </div>
+
+        <article class="prose prose-slate lg:prose-lg mx-auto bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+            <h3>Tentang Project</h3>
+            <p>
+                Project ini merupakan dokumentasi storan hafalan Al-Qur’an (Tasmi’ul Qur’an) Juz 30 serta tahajji Surah Al-Fatihah.
+                Video-video dalam project ini disusun sebagai bentuk latihan, evaluasi, dan tanggung jawab dalam menjaga hafalan
+                sesuai kaidah tajwid dan makharijul huruf.
+            </p>
+            
+            <h3>Proses Pembuatan</h3>
+            <ul class="list-disc pl-5 space-y-2 marker:text-primary text-slate-600">
+                <li>Persiapan dan muroja’ah hafalan Juz 30</li>
+                <li>Pelaksanaan tasmi’ hafalan Al-Qur’an secara mandiri</li>
+                <li>Tahajji bacaan Surah Al-Fatihah sesuai kaidah tajwid</li>
+                <li>Perekaman video sebagai dokumentasi hafalan</li>
+            </ul>
+
+            <h3>Hasil</h3>
+            <p>
+                  Hasil dari project ini berupa kumpulan video tasmi’ hafalan Al-Qur’an Juz 30 dan tahajji Surah Al-Fatihah
+                  yang diunggah sebagai arsip pribadi dan bukti proses pembelajaran. Project ini juga menjadi bagian dari
+                  penilaian dan evaluasi pembelajaran Al-Qur’an.
+            </p>
+        </article>
+        
+        <div class="mt-12 flex justify-between">
+            <a href="project-3.html" class="text-primary font-bold hover:underline">&larr; Previous Project</a>
+            <a href="project-5.html" class="text-primary font-bold hover:underline">Next Project &rarr;</a>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-slate-500 text-sm">
+                &copy; 2025 <span class="font-bold text-slate-800">Baihaqy Fawwaz A.Z</span>. All rights reserved.
+            </p>
+            <p class="text-xs text-slate-400 mt-2">Built with HTML, Tailwind CSS & ❤️</p>
+        </div>
+    </footer>
+
+</body>
+</html>
